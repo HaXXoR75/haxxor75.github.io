@@ -46,18 +46,19 @@ logo: favicon/web-app-manifest-192x192.png
 
 # Build settings
 # --------------
-remote_theme: "jekyll/minima@bf9ef98"
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
-  - jekyll-remote-theme
 
 # Uncomment the following setting if you wish to disable deprecation warnings
 #   from newer versions of sass converter. Adapt as required.
 # sass:
 #   quiet_deps: true
 #   silence_deprecations: [import]
+
+sass:
+  style: compressed
 
 feed:
   posts_limit: 200
@@ -130,5 +131,7 @@ minima:
 exclude:
     - README.md
     - .github/
+    - .sass-cache/
+    - .jekyll-cache/
     - Gemfile
     - Gemfile.lock
