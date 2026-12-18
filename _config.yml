@@ -53,15 +53,13 @@ plugins:
 
 # Uncomment the following setting if you wish to disable deprecation warnings
 #   from newer versions of sass converter. Adapt as required.
-# sass:
-#   quiet_deps: true
-#   silence_deprecations: [import]
-
 sass:
-  style: compressed
+    quiet_deps: true
+    silence_deprecations: [import]
+    style: compressed
 
 feed:
-  posts_limit: 200
+    posts_limit: 200
 
 # Minima-specific settings (applicable to Minima v3 and above only)
 # -----------------------------------------------------------------
